@@ -1,0 +1,75 @@
+<html>
+    <body>
+        <h1>Score:
+            <span id="d1">  </span>
+            <span>/</span>
+            <span id="d2"> </span>
+        </h1>
+        <h3 id="head">Score Line:
+            <span id="sp1"></span>
+        </h3>
+        <button id="dot" onclick="dotclick()">DOT</button>
+        <button id="b1" onclick="b1click()">1</button>
+        <button id="b2" onclick="b2click()">2</button>
+        <button id="b3" onclick="b3click()">3</button>
+        <button id="b4" onclick="b4click()">4</button>
+        <button id="b5" onclick="b5click()">5</button>
+        <button id="b6" onclick="b6click()">6</button>
+        <button id="wide" onclick="wclick()">W</button>
+        <button id="wide1" onclick="wideclick()">Wide</button>
+        <button id="noball" onclick="noballclick()">noball</button>
+        <script>
+            var score=0;
+            var wicket=0;
+            function dotclick(){
+                document.getElementById("sp1").innerText+=" ."
+            }
+            function b1click(){
+                score=score+1;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 1";
+            }
+            function b2click(){
+                score=score+2;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 2";
+            }
+            function b3click(){
+                score=score+3;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 3";
+            }
+            function b4click(){
+                score=score+4;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 4";
+            }
+            function b5click(){
+                score=score+5;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 5";
+            }
+            function b6click(){
+                score=score+6;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 6";
+
+            }
+            function wclick(){
+                wicket=wicket+1;
+                document.getElementById("d2").innerText=wicket;
+                document.getElementById("sp1").innerText+=" W |";
+            }
+            function wideclick(){
+                score=score+1;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 1wd";
+            }
+            function noballclick(){
+                score=score+1;
+                document.getElementById("d1").innerText=score;
+                document.getElementById("sp1").innerText+=" 1nb";
+            }
+        </script>
+    </body>
+</html>
